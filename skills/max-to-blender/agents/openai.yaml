@@ -1,0 +1,4 @@
+interface:
+  display_name: "Max → Blender 队列转换"
+  short_description: "用独立队列工具转换 Max 资产，读取结果警告并维护已验证的修复"
+  default_prompt: "使用 $max-to-blender 转换我指定的资产目录，并检查结果和警告。"

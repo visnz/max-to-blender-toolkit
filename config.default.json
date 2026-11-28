@@ -1,0 +1,9 @@
+{
+  "max_batch": "",
+  "max_plugin": "",
+  "blender": "",
+  "blender_plugin": "",
+  "bridge": "C:\\TEMP3D",
+  "timeout_seconds": 900,
+  "fix_group_offsets": true
+}

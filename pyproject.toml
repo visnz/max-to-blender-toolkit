@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "max-to-blender-toolkit"
+version = "0.3.2"
+description = "Local MaxToBlender queue manager for Windows"
+requires-python = ">=3.11"
+dependencies = ["Pillow==11.3.0", "tkinterdnd2==0.4.3"]
+
+[project.scripts]
+max-to-blender = "max_to_blender.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
